@@ -1,0 +1,34 @@
+DataScope - full website export
+================================
+
+This zip contains the complete website:
+  backend/          FastAPI server, your unmodified model artifacts (xgb.pkl etc.), game data JSON, tests
+  frontend/         Next.js source code (all pages, labs, Simulator)
+  frontend/out/     the ready-built website (static HTML/JS/CSS) - no build step needed
+  Dockerfile        one-container deployment (API + website on one port)
+  README.md         full documentation; NOTES_game_data.md has data sources and approximations
+
+Quick start (uses the prebuilt site in frontend/out)
+----------------------------------------------------
+1. Install Python 3.11+.
+2. In a terminal, from this folder:
+     python -m venv .venv
+     .venv\Scripts\activate        (Windows)   or   source .venv/bin/activate   (macOS/Linux)
+     pip install -r backend/requirements.txt
+3. Start the server:
+     Windows (PowerShell):  $env:STATIC_DIR="$PWD/frontend/out"; uvicorn app.main:app --app-dir backend --port 8000
+     macOS/Linux:           STATIC_DIR="$PWD/frontend/out" uvicorn app.main:app --app-dir backend --port 8000
+4. Open http://localhost:8000  (the Simulator is at http://localhost:8000/simulator/)
+
+History is stored in a local SQLite file by default; set DATABASE_URL to use MySQL/Postgres.
+
+Rebuild the frontend after editing (optional)
+---------------------------------------------
+  cd frontend
+  pnpm install      (or npm install)
+  pnpm build        -> regenerates frontend/out
+
+Docker (optional)
+-----------------
+  docker build -t datascope .
+  docker run -p 3000:3000 datascope    (then open http://localhost:3000)

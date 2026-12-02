@@ -1,0 +1,14 @@
+# Pinned so the attached xgb.pkl (serialised by xgboost 2.1.3) loads unchanged.
+xgboost==2.1.3
+shap==0.54.1
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.14.4
+joblib==1.6.0
+# Durable history in the managed MySQL/TiDB database (SQLite fallback for local runs).
+sqlalchemy==2.0.36
+pymysql==1.1.1
+cryptography==44.0.0

@@ -1,0 +1,26 @@
+{
+    "logreg": {
+        "accuracy": 0.7484274160607793,
+        "precision": 0.7575362554994297,
+        "recall": 0.7449723579841359,
+        "f1_score": 0.7512017774187033,
+        "roc_auc": 0.847690292427558,
+        "avg_single_predict_proba_latency_ms": 2.038449307980045
+    },
+    "rf": {
+        "accuracy": 0.8795850012253901,
+        "precision": 0.8912418944430764,
+        "recall": 0.8699623427609967,
+        "f1_score": 0.8804735647096984,
+        "roc_auc": 0.9516660474325107,
+        "avg_single_predict_proba_latency_ms": 49.79122530800669
+    },
+    "xgb": {
+        "accuracy": 0.8011600359447758,
+        "precision": 0.8206553786538624,
+        "recall": 0.7805464305744731,
+        "f1_score": 0.8000985545335085,
+        "roc_auc": 0.898090447033695,
+        "avg_single_predict_proba_latency_ms": 4.2566597199911484
+    }
+}

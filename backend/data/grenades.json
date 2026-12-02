@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "dataset": "CS:GO grenade attributes",
+    "game": "Counter-Strike: Global Offensive",
+    "game_version": "CS:GO (values cross-checked against the CS:GO sections of the Counter-Strike Wiki, retrieved 2026-11-28)",
+    "source_name": "Counter-Strike Wiki (Fandom): HE Grenade, Flashbang, Smoke Grenade, Molotov, Incendiary Grenade, Decoy Grenade pages",
+    "source_urls": [
+      "https://counterstrike.fandom.com/wiki/HE_Grenade",
+      "https://counterstrike.fandom.com/wiki/Flashbang",
+      "https://counterstrike.fandom.com/wiki/Smoke_Grenade",
+      "https://counterstrike.fandom.com/wiki/Molotov",
+      "https://counterstrike.fandom.com/wiki/Incendiary_Grenade",
+      "https://counterstrike.fandom.com/wiki/Decoy_Grenade"
+    ],
+    "retrieved": "2026-11-28",
+    "notes": [
+      "The wiki reports maximum damage; the distance falloff curve is not modeled (see NOTES_game_data.md).",
+      "HE fuse time and flashbang throw distance are not stated on the cited pages and are marked uncertain in NOTES_game_data.md.",
+      "Molotov and incendiary share the same fire behaviour in CS:GO (40 dmg/s, ~7.03 s, 100% armor penetration)."
+    ]
+  },
+  "grenades": [
+    {
+      "id": "hegrenade",
+      "name": "HE Grenade",
+      "price": 300,
+      "max_carried": 1,
+      "max_damage_unarmored": 98,
+      "max_damage_armored": 57,
+      "blast_radius_units": 384,
+      "blast_radius_meters": 9.75,
+      "impact_damage": 2,
+      "kill_award": 300,
+      "notes": "Max blast radius 384 units (six head-height crates)."
+    },
+    {
+      "id": "flashbang",
+      "name": "Flashbang",
+      "price": 200,
+      "max_carried": 2,
+      "max_blind_seconds": 4.87,
+      "full_blind_seconds": 1.88,
+      "blind_angle_deg": 53,
+      "impact_damage_head": 6,
+      "impact_damage_body": 3,
+      "kill_award": 300,
+      "notes": "Full effect within ~53 degrees of the crosshair at close range; duration scales down with angle and distance."
+    },
+    {
+      "id": "smokegrenade",
+      "name": "Smoke Grenade",
+      "price": 300,
+      "max_carried": 1,
+      "duration_seconds": 18,
+      "radius_units": 144,
+      "radius_meters": 3.66,
+      "impact_damage": 3,
+      "kill_award": 300,
+      "notes": "288 unit diameter cloud, 18 s after the fuse expires."
+    },
+    {
+      "id": "molotovgrenade",
+      "name": "Molotov",
+      "price": 400,
+      "max_carried": 1,
+      "burn_dps": 40,
+      "duration_seconds": 7.03125,
+      "armor_penetration_pct": 100,
+      "impact_damage_head": 6,
+      "impact_damage_body": 3,
+      "kill_award": 300,
+      "notes": "Ramp-up 1..8 damage per tick, then 40 dmg/s at 100% armor penetration."
+    },
+    {
+      "id": "incendiarygrenade",
+      "name": "Incendiary Grenade",
+      "price": 600,
+      "max_carried": 1,
+      "burn_dps": 40,
+      "duration_seconds": 7.03125,
+      "armor_penetration_pct": 100,
+      "impact_damage_head": 6,
+      "impact_damage_body": 3,
+      "kill_award": 300,
+      "notes": "CS:GO price is $600 (CS2 lowered it to $500)."
+    },
+    {
+      "id": "decoygrenade",
+      "name": "Decoy Grenade",
+      "price": 50,
+      "max_carried": 1,
+      "duration_seconds": 18,
+      "explosion_damage_unarmored": {
+        "head": 20,
+        "chest": 20,
+        "stomach": 17,
+        "leg": 14
+      },
+      "explosion_damage_armored": {
+        "head": 11,
+        "chest": 10,
+        "stomach": 9,
+        "leg": 6
+      },
+      "impact_damage_head": 6,
+      "impact_damage_body": 3,
+      "kill_award": 300,
+      "notes": "Self-detonates after roughly 18 s."
+    }
+  ]
+}

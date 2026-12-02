@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "dataset": "CS:GO surface / bullet-penetration properties",
+    "game": "Counter-Strike: Global Offensive",
+    "game_version": "CS:GO (surfaceproperties_cs.txt, last CS:GO-era commit of the SteamTracking mirror)",
+    "source_name": "SteamTracking GameTracking-CS2, csgo/scripts/surfaceproperties_cs.txt",
+    "source_url": "https://github.com/SteamTracking/GameTracking-CS2/blob/5ed109ff67960ed34f72ca064e82b1a89ca9ba83/csgo/scripts/surfaceproperties_cs.txt",
+    "retrieved": "2026-11-28",
+    "notes": [
+      "Values are read directly from the shipped surface properties file; 'base' inheritance already resolved.",
+      "penetration_modifier: how easily a bullet passes through (0.001-1.0, higher = easier).",
+      "damage_modifier: fraction of bullet energy kept while passing through the material.",
+      "The wallbang lab applies these through a simplified penetration model (see NOTES_game_data.md)."
+    ]
+  },
+  "materials": [
+    {
+      "id": "concrete",
+      "name": "Concrete wall",
+      "penetration_modifier": 0.5,
+      "damage_modifier": 0.25,
+      "thickness_hint": null
+    },
+    {
+      "id": "concrete_block",
+      "name": "Concrete block",
+      "penetration_modifier": 0.5,
+      "damage_modifier": 0.25,
+      "thickness_hint": null
+    },
+    {
+      "id": "brick",
+      "name": "Brick",
+      "penetration_modifier": 0.47,
+      "damage_modifier": 0.25,
+      "thickness_hint": null
+    },
+    {
+      "id": "plaster",
+      "name": "Plaster",
+      "penetration_modifier": 0.7,
+      "damage_modifier": 0.6,
+      "thickness_hint": null
+    },
+    {
+      "id": "sheetrock",
+      "name": "Drywall / sheetrock",
+      "penetration_modifier": 0.85,
+      "damage_modifier": 0.6,
+      "thickness_hint": null
+    },
+    {
+      "id": "wood",
+      "name": "Wood plank",
+      "penetration_modifier": 0.9,
+      "damage_modifier": 0.6,
+      "thickness_hint": null
+    },
+    {
+      "id": "metal",
+      "name": "Sheet metal",
+      "penetration_modifier": 0.4,
+      "damage_modifier": 0.3,
+      "thickness_hint": 0.1
+    },
+    {
+      "id": "solidmetal",
+      "name": "Solid steel",
+      "penetration_modifier": 0.27,
+      "damage_modifier": 0.3,
+      "thickness_hint": null
+    },
+    {
+      "id": "metalgrate",
+      "name": "Metal grate",
+      "penetration_modifier": 0.95,
+      "damage_modifier": 0.99,
+      "thickness_hint": 0.5
+    },
+    {
+      "id": "grate",
+      "name": "Grate",
+      "penetration_modifier": 0.95,
+      "damage_modifier": 0.99,
+      "thickness_hint": 0.5
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "penetration_modifier": 0.99,
+      "damage_modifier": 0.5,
+      "thickness_hint": 0.5
+    },
+    {
+      "id": "tile",
+      "name": "Tile",
+      "penetration_modifier": 0.7,
+      "damage_modifier": 0.3,
+      "thickness_hint": 0.5
+    },
+    {
+      "id": "dirt",
+      "name": "Dirt",
+      "penetration_modifier": 0.6,
+      "damage_modifier": 0.3,
+      "thickness_hint": null
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "penetration_modifier": 0.3,
+      "damage_modifier": 0.25,
+      "thickness_hint": null
+    },
+    {
+      "id": "computer",
+      "name": "Computer",
+      "penetration_modifier": 0.4,
+      "damage_modifier": 0.45,
+      "thickness_hint": null
+    },
+    {
+      "id": "cardboard",
+      "name": "Cardboard",
+      "penetration_modifier": 0.95,
+      "damage_modifier": 0.99,
+      "thickness_hint": 0.25
+    },
+    {
+      "id": "plastic",
+      "name": "Plastic",
+      "penetration_modifier": 0.75,
+      "damage_modifier": 0.5,
+      "thickness_hint": 0.25
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber",
+      "penetration_modifier": 0.85,
+      "damage_modifier": 0.5,
+      "thickness_hint": null
+    },
+    {
+      "id": "carpet",
+      "name": "Carpet",
+      "penetration_modifier": 0.75,
+      "damage_modifier": 0.3,
+      "thickness_hint": 0.1
+    },
+    {
+      "id": "asphalt",
+      "name": "Asphalt",
+      "penetration_modifier": 0.55,
+      "damage_modifier": 0.3,
+      "thickness_hint": null
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "penetration_modifier": 0.5,
+      "damage_modifier": 0.25,
+      "thickness_hint": null
+    },
+    {
+      "id": "stucco",
+      "name": "Stucco",
+      "penetration_modifier": 0.5,
+      "damage_modifier": 0.25,
+      "thickness_hint": null
+    }
+  ]
+}

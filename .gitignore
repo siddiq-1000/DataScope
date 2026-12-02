@@ -1,0 +1,14 @@
+node_modules/
+.next/
+out/
+frontend/out/
+__pycache__/
+*.pyc
+*.db
+backend/.venv/
+.venv/
+.env
+.env.local
+DEPLOY_NOTES.md
+*.zip
+*.tsbuildinfo

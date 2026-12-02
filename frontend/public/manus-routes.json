@@ -1,0 +1,36 @@
+{
+ "routes": [
+  {
+   "path": "/",
+   "title": "Home"
+  },
+  {
+   "path": "/predictor/",
+   "title": "Win Predictor"
+  },
+  {
+   "path": "/weapons/",
+   "title": "Weapon Lab"
+  },
+  {
+   "path": "/accuracy/",
+   "title": "Accuracy Lab"
+  },
+  {
+   "path": "/wallbang/",
+   "title": "Wallbang Lab"
+  },
+  {
+   "path": "/maps/",
+   "title": "Map & Doors"
+  },
+  {
+   "path": "/history/",
+   "title": "History & Models"
+  },
+  {
+   "path": "/simulator/",
+   "title": "Simulator"
+  }
+ ]
+}

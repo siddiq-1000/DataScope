@@ -1,0 +1,1305 @@
+{
+  "meta": {
+    "dataset": "CS:GO weapon attributes",
+    "game": "Counter-Strike: Global Offensive",
+    "game_version": "1.35.4.4",
+    "source_name": "csgo-weapon-json-output (twowordbird), parsed from CS:GO weapon scripts",
+    "source_url": "https://github.com/twowordbird/csgo-weapon-json-output/blob/master/weapons-1.35.4.4.json",
+    "retrieved": "2026-11-28",
+    "notes": [
+      "base_damage is the unmodified damage value before range falloff and hitgroup multipliers.",
+      "armor_ratio is Valve's raw value; the game multiplies it by 0.5 when applying armor.",
+      "inaccuracy values are the raw weapon-script units; the lab converts them to a cone angle (see ballistics module).",
+      "MP5-SD is present in the model's feature list but not in this dataset version, so it is not offered in the weapon lab."
+    ]
+  },
+  "weapons": [
+    {
+      "id": "galilar",
+      "name": "Galil AR",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 2000,
+      "base_damage": 30,
+      "armor_ratio": 1.55,
+      "armor_penetration_pct": 77.5,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.09,
+      "rpm": 666.7,
+      "clip_size": 35,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 215,
+      "recoil": {
+        "magnitude": 21,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 8.77,
+        "crouch": 6.58,
+        "move": 123.56,
+        "jump": 0.852,
+        "land": 0.256,
+        "fire": 8.78,
+        "ladder": 113.58
+      },
+      "recovery_time": {
+        "stand": 0.5388,
+        "crouch": 0.3849
+      }
+    },
+    {
+      "id": "famas",
+      "name": "FAMAS",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 2250,
+      "base_damage": 30,
+      "armor_ratio": 1.4,
+      "armor_penetration_pct": 70.0,
+      "range_modifier": 0.96,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.09,
+      "rpm": 666.7,
+      "clip_size": 25,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 220,
+      "recoil": {
+        "magnitude": 20,
+        "angle": 0,
+        "angle_variance": 60,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 9.85,
+        "crouch": 7.39,
+        "move": 99.34,
+        "jump": 0.685,
+        "land": 0.205,
+        "fire": 6.7,
+        "ladder": 118.716
+      },
+      "recovery_time": {
+        "stand": 0.4706,
+        "crouch": 0.3362
+      }
+    },
+    {
+      "id": "ak47",
+      "name": "AK-47",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 2700,
+      "base_damage": 36,
+      "armor_ratio": 1.55,
+      "armor_penetration_pct": 77.5,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.1,
+      "rpm": 600.0,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 215,
+      "recoil": {
+        "magnitude": 30,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 6.41,
+        "crouch": 4.81,
+        "move": 175.06,
+        "jump": 0.807,
+        "land": 0.242,
+        "fire": 7.8,
+        "ladder": 140.0
+      },
+      "recovery_time": {
+        "stand": 0.368,
+        "crouch": 0.3053
+      }
+    },
+    {
+      "id": "sg553",
+      "name": "SG 553",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 3000,
+      "base_damage": 30,
+      "armor_ratio": 2.0,
+      "armor_penetration_pct": 100.0,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.09,
+      "rpm": 666.7,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.5,
+      "move_speed": 210,
+      "recoil": {
+        "magnitude": 28,
+        "angle": 0,
+        "angle_variance": 60,
+        "magnitude_variance": 2
+      },
+      "inaccuracy": {
+        "stand": 3.78,
+        "crouch": 2.84,
+        "move": 136.01,
+        "jump": 0.627,
+        "land": 0.188,
+        "fire": 6.68,
+        "ladder": 83.66
+      },
+      "recovery_time": {
+        "stand": 0.4529,
+        "crouch": 0.3792
+      }
+    },
+    {
+      "id": "m4a1s",
+      "name": "M4A1-S",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 3100,
+      "base_damage": 33,
+      "armor_ratio": 1.4,
+      "armor_penetration_pct": 70.0,
+      "range_modifier": 0.99,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.1,
+      "rpm": 600.0,
+      "clip_size": 20,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 225,
+      "recoil": {
+        "magnitude": 25,
+        "angle": 0,
+        "angle_variance": 65,
+        "magnitude_variance": 3
+      },
+      "inaccuracy": {
+        "stand": 4.9,
+        "crouch": 3.68,
+        "move": 92.88,
+        "jump": 0.656,
+        "land": 0.197,
+        "fire": 12.0,
+        "ladder": 110.994
+      },
+      "recovery_time": {
+        "stand": 0.4237,
+        "crouch": 0.3026
+      }
+    },
+    {
+      "id": "m4a4",
+      "name": "M4A4",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 3100,
+      "base_damage": 33,
+      "armor_ratio": 1.4,
+      "armor_penetration_pct": 70.0,
+      "range_modifier": 0.97,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.09,
+      "rpm": 666.7,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 225,
+      "recoil": {
+        "magnitude": 23,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 4.9,
+        "crouch": 4.1,
+        "move": 137.88,
+        "jump": 0.64,
+        "land": 0.192,
+        "fire": 7.0,
+        "ladder": 110.994
+      },
+      "recovery_time": {
+        "stand": 0.3389,
+        "crouch": 0.2421
+      }
+    },
+    {
+      "id": "aug",
+      "name": "AUG",
+      "category": "rifle",
+      "type": "Rifle",
+      "price": 3300,
+      "base_damage": 28,
+      "armor_ratio": 1.8,
+      "armor_penetration_pct": 90.0,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.09,
+      "rpm": 666.7,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.5,
+      "move_speed": 220,
+      "recoil": {
+        "magnitude": 26,
+        "angle": 0,
+        "angle_variance": 60,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 3.85,
+        "crouch": 2.88,
+        "move": 135.45,
+        "jump": 0.693,
+        "land": 0.208,
+        "fire": 6.16,
+        "ladder": 110.04
+      },
+      "recovery_time": {
+        "stand": 0.4297,
+        "crouch": 0.3055
+      }
+    },
+    {
+      "id": "ssg08",
+      "name": "SSG 08",
+      "category": "sniper",
+      "type": "Sniper Rifle",
+      "price": 1700,
+      "base_damage": 88,
+      "armor_ratio": 1.7,
+      "armor_penetration_pct": 85.0,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 1.25,
+      "rpm": 48.0,
+      "clip_size": 10,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 0.28,
+      "move_speed": 230,
+      "recoil": {
+        "magnitude": 33,
+        "angle": 0,
+        "angle_variance": 20,
+        "magnitude_variance": 15
+      },
+      "inaccuracy": {
+        "stand": 31.7,
+        "crouch": 23.78,
+        "move": 123.45,
+        "jump": 0.716,
+        "land": 0.215,
+        "fire": 22.92,
+        "ladder": 95.49
+      },
+      "recovery_time": {
+        "stand": 0.1421,
+        "crouch": 0.0558
+      }
+    },
+    {
+      "id": "awp",
+      "name": "AWP",
+      "category": "sniper",
+      "type": "Sniper Rifle",
+      "price": 4750,
+      "base_damage": 115,
+      "armor_ratio": 1.95,
+      "armor_penetration_pct": 97.5,
+      "range_modifier": 0.99,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 1.455,
+      "rpm": 41.2,
+      "clip_size": 10,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 0.2,
+      "move_speed": 200,
+      "recoil": {
+        "magnitude": 78,
+        "angle": 0,
+        "angle_variance": 20,
+        "magnitude_variance": 15
+      },
+      "inaccuracy": {
+        "stand": 80.8,
+        "crouch": 60.6,
+        "move": 176.48,
+        "jump": 1.024,
+        "land": 0.307,
+        "fire": 53.85,
+        "ladder": 136.5
+      },
+      "recovery_time": {
+        "stand": 0.3454,
+        "crouch": 0.2467
+      }
+    },
+    {
+      "id": "g3sg1",
+      "name": "G3SG1",
+      "category": "sniper",
+      "type": "Sniper Rifle",
+      "price": 5000,
+      "base_damage": 80,
+      "armor_ratio": 1.65,
+      "armor_penetration_pct": 82.5,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.25,
+      "rpm": 240.0,
+      "clip_size": 20,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.3,
+      "move_speed": 215,
+      "recoil": {
+        "magnitude": 30,
+        "angle": 0,
+        "angle_variance": 30,
+        "magnitude_variance": 4
+      },
+      "inaccuracy": {
+        "stand": 25.8,
+        "crouch": 19.35,
+        "move": 150.48,
+        "jump": 0.873,
+        "land": 0.262,
+        "fire": 18.61,
+        "ladder": 116.39
+      },
+      "recovery_time": {
+        "stand": 0.5443,
+        "crouch": 0.3888
+      }
+    },
+    {
+      "id": "scar20",
+      "name": "SCAR-20",
+      "category": "sniper",
+      "type": "Sniper Rifle",
+      "price": 5000,
+      "base_damage": 80,
+      "armor_ratio": 1.65,
+      "armor_penetration_pct": 82.5,
+      "range_modifier": 0.98,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.25,
+      "rpm": 240.0,
+      "clip_size": 20,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.3,
+      "move_speed": 215,
+      "recoil": {
+        "magnitude": 31,
+        "angle": 0,
+        "angle_variance": 30,
+        "magnitude_variance": 4
+      },
+      "inaccuracy": {
+        "stand": 25.8,
+        "crouch": 19.35,
+        "move": 150.48,
+        "jump": 0.873,
+        "land": 0.262,
+        "fire": 18.61,
+        "ladder": 116.39
+      },
+      "recovery_time": {
+        "stand": 0.5443,
+        "crouch": 0.3888
+      }
+    },
+    {
+      "id": "mac10",
+      "name": "MAC-10",
+      "category": "smg",
+      "type": "SMG",
+      "price": 1050,
+      "base_damage": 29,
+      "armor_ratio": 1.15,
+      "armor_penetration_pct": 57.5,
+      "range_modifier": 0.8,
+      "range": 3600,
+      "penetration": 1,
+      "cycle_time": 0.075,
+      "rpm": 800.0,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 18,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 13.3,
+        "crouch": 9.98,
+        "move": 13.99,
+        "jump": 0.228,
+        "land": 0.069,
+        "fire": 4.76,
+        "ladder": 34.26
+      },
+      "recovery_time": {
+        "stand": 0.3997,
+        "crouch": 0.2855
+      }
+    },
+    {
+      "id": "ump45",
+      "name": "UMP-45",
+      "category": "smg",
+      "type": "SMG",
+      "price": 1200,
+      "base_damage": 35,
+      "armor_ratio": 1.3,
+      "armor_penetration_pct": 65.0,
+      "range_modifier": 0.85,
+      "range": 3700,
+      "penetration": 1,
+      "cycle_time": 0.09,
+      "rpm": 666.7,
+      "clip_size": 25,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 1.0,
+      "move_speed": 230,
+      "recoil": {
+        "magnitude": 23,
+        "angle": 0.0,
+        "angle_variance": 40,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 13.43,
+        "crouch": 10.07,
+        "move": 28.76,
+        "jump": 0.282,
+        "land": 0.085,
+        "fire": 3.42,
+        "ladder": 42.35
+      },
+      "recovery_time": {
+        "stand": 0.35,
+        "crouch": 0.25
+      }
+    },
+    {
+      "id": "mp9",
+      "name": "MP9",
+      "category": "smg",
+      "type": "SMG",
+      "price": 1250,
+      "base_damage": 26,
+      "armor_ratio": 1.2,
+      "armor_penetration_pct": 60.0,
+      "range_modifier": 0.87,
+      "range": 3600,
+      "penetration": 1,
+      "cycle_time": 0.07,
+      "rpm": 857.1,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 19,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 9.0,
+        "crouch": 5.5,
+        "move": 29.04,
+        "jump": 0.186,
+        "land": 0.056,
+        "fire": 3.7,
+        "ladder": 148.913
+      },
+      "recovery_time": {
+        "stand": 0.2579,
+        "crouch": 0.1842
+      }
+    },
+    {
+      "id": "bizon",
+      "name": "PP-Bizon",
+      "category": "smg",
+      "type": "SMG",
+      "price": 1400,
+      "base_damage": 27,
+      "armor_ratio": 1.15,
+      "armor_penetration_pct": 57.5,
+      "range_modifier": 0.8,
+      "range": 3600,
+      "penetration": 1,
+      "cycle_time": 0.08,
+      "rpm": 750.0,
+      "clip_size": 64,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 1,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 18,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 14.0,
+        "crouch": 10.5,
+        "move": 27.57,
+        "jump": 0.265,
+        "land": 0.08,
+        "fire": 2.88,
+        "ladder": 169.65
+      },
+      "recovery_time": {
+        "stand": 0.3316,
+        "crouch": 0.2368
+      }
+    },
+    {
+      "id": "mp7",
+      "name": "MP7",
+      "category": "smg",
+      "type": "SMG",
+      "price": 1700,
+      "base_damage": 29,
+      "armor_ratio": 1.25,
+      "armor_penetration_pct": 62.5,
+      "range_modifier": 0.85,
+      "range": 3600,
+      "penetration": 1,
+      "cycle_time": 0.08,
+      "rpm": 750.0,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.6,
+      "move_speed": 220,
+      "recoil": {
+        "magnitude": 16,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 10.0,
+        "crouch": 5.92,
+        "move": 19.86,
+        "jump": 0.384,
+        "land": 0.115,
+        "fire": 2.18,
+        "ladder": 57.56
+      },
+      "recovery_time": {
+        "stand": 0.4375,
+        "crouch": 0.3125
+      }
+    },
+    {
+      "id": "p90",
+      "name": "P90",
+      "category": "smg",
+      "type": "SMG",
+      "price": 2350,
+      "base_damage": 26,
+      "armor_ratio": 1.38,
+      "armor_penetration_pct": 69.0,
+      "range_modifier": 0.86,
+      "range": 3700,
+      "penetration": 1,
+      "cycle_time": 0.07,
+      "rpm": 857.1,
+      "clip_size": 50,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 1.0,
+      "move_speed": 230,
+      "recoil": {
+        "magnitude": 16,
+        "angle": 0,
+        "angle_variance": 70,
+        "magnitude_variance": 1
+      },
+      "inaccuracy": {
+        "stand": 13.65,
+        "crouch": 10.24,
+        "move": 31,
+        "jump": 0.65,
+        "land": 0.082,
+        "fire": 2.85,
+        "ladder": 132.17
+      },
+      "recovery_time": {
+        "stand": 0.3721,
+        "crouch": 0.2658
+      }
+    },
+    {
+      "id": "glock",
+      "name": "Glock-18",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 200,
+      "base_damage": 28,
+      "armor_ratio": 0.94,
+      "armor_penetration_pct": 47.0,
+      "range_modifier": 0.9,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.15,
+      "rpm": 400.0,
+      "clip_size": 20,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.0,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 18,
+        "angle": 0,
+        "angle_variance": 20,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 5.6,
+        "crouch": 4.2,
+        "move": 12.0,
+        "jump": 0.616,
+        "land": 0.185,
+        "fire": 56.0,
+        "ladder": 137.0
+      },
+      "recovery_time": {
+        "stand": 0.3316,
+        "crouch": 0.2763
+      }
+    },
+    {
+      "id": "p2000",
+      "name": "P2000",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 200,
+      "base_damage": 35,
+      "armor_ratio": 1.01,
+      "armor_penetration_pct": 50.5,
+      "range_modifier": 0.91,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.17,
+      "rpm": 352.9,
+      "clip_size": 13,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.0,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 26,
+        "angle": 0,
+        "angle_variance": 0,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 4.9,
+        "crouch": 3.68,
+        "move": 13.0,
+        "jump": 0.638,
+        "land": 0.191,
+        "fire": 50.0,
+        "ladder": 138.32
+      },
+      "recovery_time": {
+        "stand": 0.3495,
+        "crouch": 0.2913
+      }
+    },
+    {
+      "id": "usps",
+      "name": "USP-S",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 200,
+      "base_damage": 35,
+      "armor_ratio": 1.01,
+      "armor_penetration_pct": 50.5,
+      "range_modifier": 0.91,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.17,
+      "rpm": 352.9,
+      "clip_size": 12,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.5,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 29,
+        "angle": 0,
+        "angle_variance": 0,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 4.9,
+        "crouch": 3.68,
+        "move": 13.87,
+        "jump": 0.638,
+        "land": 0.191,
+        "fire": 71.0,
+        "ladder": 138.32
+      },
+      "recovery_time": {
+        "stand": 0.3495,
+        "crouch": 0.2913
+      }
+    },
+    {
+      "id": "p250",
+      "name": "P250",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 300,
+      "base_damage": 35,
+      "armor_ratio": 1.553,
+      "armor_penetration_pct": 77.6,
+      "range_modifier": 0.85,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.15,
+      "rpm": 400.0,
+      "clip_size": 13,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.0,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 26,
+        "angle": 0,
+        "angle_variance": 10,
+        "magnitude_variance": 3
+      },
+      "inaccuracy": {
+        "stand": 9.1,
+        "crouch": 6.83,
+        "move": 13.41,
+        "jump": 0.633,
+        "land": 0.19,
+        "fire": 52.45,
+        "ladder": 138.0
+      },
+      "recovery_time": {
+        "stand": 0.3454,
+        "crouch": 0.2878
+      }
+    },
+    {
+      "id": "cz75auto",
+      "name": "CZ75-Auto",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 500,
+      "base_damage": 33,
+      "armor_ratio": 1.553,
+      "armor_penetration_pct": 77.6,
+      "range_modifier": 0.85,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.1,
+      "rpm": 600.0,
+      "clip_size": 12,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 3,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 27,
+        "angle": 0,
+        "angle_variance": 180,
+        "magnitude_variance": 12
+      },
+      "inaccuracy": {
+        "stand": 10.43,
+        "crouch": 7.6,
+        "move": 13.41,
+        "jump": 0.633,
+        "land": 0.19,
+        "fire": 25.0,
+        "ladder": 138.0
+      },
+      "recovery_time": {
+        "stand": 0.3454,
+        "crouch": 0.2878
+      }
+    },
+    {
+      "id": "elite",
+      "name": "Dual Berettas",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 500,
+      "base_damage": 38,
+      "armor_ratio": 1.15,
+      "armor_penetration_pct": 57.5,
+      "range_modifier": 0.79,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.12,
+      "rpm": 500.0,
+      "clip_size": 30,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.0,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 27,
+        "angle": 0.0,
+        "angle_variance": 20,
+        "magnitude_variance": 4
+      },
+      "inaccuracy": {
+        "stand": 7.0,
+        "crouch": 5.25,
+        "move": 17.85,
+        "jump": 0.849,
+        "land": 0.255,
+        "fire": 11.16,
+        "ladder": 102.0
+      },
+      "recovery_time": {
+        "stand": 0.525,
+        "crouch": 0.4375
+      }
+    },
+    {
+      "id": "fiveseven",
+      "name": "Five-SeveN",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 500,
+      "base_damage": 32,
+      "armor_ratio": 1.823,
+      "armor_penetration_pct": 91.1,
+      "range_modifier": 0.81,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.15,
+      "rpm": 400.0,
+      "clip_size": 20,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.0,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 25,
+        "angle": 0,
+        "angle_variance": 5,
+        "magnitude_variance": 4
+      },
+      "inaccuracy": {
+        "stand": 9.1,
+        "crouch": 6.83,
+        "move": 13.41,
+        "jump": 0.633,
+        "land": 0.19,
+        "fire": 32.45,
+        "ladder": 138.0
+      },
+      "recovery_time": {
+        "stand": 0.3326,
+        "crouch": 0.2738
+      }
+    },
+    {
+      "id": "tec9",
+      "name": "Tec-9",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 500,
+      "base_damage": 33,
+      "armor_ratio": 1.812,
+      "armor_penetration_pct": 90.6,
+      "range_modifier": 0.79,
+      "range": 4096,
+      "penetration": 1,
+      "cycle_time": 0.12,
+      "rpm": 500.0,
+      "clip_size": 24,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2,
+      "move_speed": 240,
+      "recoil": {
+        "magnitude": 23,
+        "angle": 0,
+        "angle_variance": 60,
+        "magnitude_variance": 3
+      },
+      "inaccuracy": {
+        "stand": 9.43,
+        "crouch": 7.57,
+        "move": 3.81,
+        "jump": 0.504,
+        "land": 0.211,
+        "fire": 36.88,
+        "ladder": 120.6
+      },
+      "recovery_time": {
+        "stand": 0.3868,
+        "crouch": 0.3224
+      }
+    },
+    {
+      "id": "deagle",
+      "name": "Desert Eagle",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 700,
+      "base_damage": 63,
+      "armor_ratio": 1.864,
+      "armor_penetration_pct": 93.2,
+      "range_modifier": 0.81,
+      "range": 4096,
+      "penetration": 2,
+      "cycle_time": 0.225,
+      "rpm": 266.7,
+      "clip_size": 7,
+      "pellets": 1,
+      "full_auto": false,
+      "spread": 2.0,
+      "move_speed": 230,
+      "recoil": {
+        "magnitude": 48.200001,
+        "angle": 0.0,
+        "angle_variance": 60,
+        "magnitude_variance": 18
+      },
+      "inaccuracy": {
+        "stand": 4.2,
+        "crouch": 2.18,
+        "move": 48.1,
+        "jump": 1.966,
+        "land": 0.73,
+        "fire": 72.23,
+        "ladder": 152.0
+      },
+      "recovery_time": {
+        "stand": 0.8112,
+        "crouch": 0.4499
+      }
+    },
+    {
+      "id": "r8revolver",
+      "name": "R8 Revolver",
+      "category": "pistol",
+      "type": "Pistol",
+      "price": 850,
+      "base_damage": 86,
+      "armor_ratio": 1.864,
+      "armor_penetration_pct": 93.2,
+      "range_modifier": 0.94,
+      "range": 4096,
+      "penetration": 2,
+      "cycle_time": 0.5,
+      "rpm": 120.0,
+      "clip_size": 8,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 0.52,
+      "move_speed": 180,
+      "recoil": {
+        "magnitude": 20,
+        "angle": 0,
+        "angle_variance": 40,
+        "magnitude_variance": 0
+      },
+      "inaccuracy": {
+        "stand": 2.0,
+        "crouch": 1.0,
+        "move": 6.5,
+        "jump": 0.24,
+        "land": 0.13,
+        "fire": 50.0,
+        "ladder": 12.0
+      },
+      "recovery_time": {
+        "stand": 0.9,
+        "crouch": 0.7
+      }
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "category": "shotgun",
+      "type": "Shotgun",
+      "price": 1200,
+      "base_damage": 26,
+      "armor_ratio": 1.0,
+      "armor_penetration_pct": 50.0,
+      "range_modifier": 0.7,
+      "range": 3000,
+      "penetration": 0,
+      "cycle_time": 0.88,
+      "rpm": 68.2,
+      "clip_size": 8,
+      "pellets": 9,
+      "full_auto": false,
+      "spread": 40.0,
+      "move_speed": 220,
+      "recoil": {
+        "magnitude": 143,
+        "angle": 0,
+        "angle_variance": 20,
+        "magnitude_variance": 22
+      },
+      "inaccuracy": {
+        "stand": 7.0,
+        "crouch": 5.25,
+        "move": 36.75,
+        "jump": 0.788,
+        "land": 0.236,
+        "fire": 9.72,
+        "ladder": 78.75
+      },
+      "recovery_time": {
+        "stand": 0.4605,
+        "crouch": 0.3289
+      }
+    },
+    {
+      "id": "sawedoff",
+      "name": "Sawed-Off",
+      "category": "shotgun",
+      "type": "Shotgun",
+      "price": 1200,
+      "base_damage": 32,
+      "armor_ratio": 1.5,
+      "armor_penetration_pct": 75.0,
+      "range_modifier": 0.45,
+      "range": 650,
+      "penetration": 1,
+      "cycle_time": 0.85,
+      "rpm": 70.6,
+      "clip_size": 7,
+      "pellets": 8,
+      "full_auto": false,
+      "spread": 62.0,
+      "move_speed": 210,
+      "recoil": {
+        "magnitude": 143,
+        "angle": 0.0,
+        "angle_variance": 20,
+        "magnitude_variance": 22
+      },
+      "inaccuracy": {
+        "stand": 7.0,
+        "crouch": 5.25,
+        "move": 16.8,
+        "jump": 0.36,
+        "land": 0.108,
+        "fire": 9.72,
+        "ladder": 36.0
+      },
+      "recovery_time": {
+        "stand": 0.4605,
+        "crouch": 0.3289
+      }
+    },
+    {
+      "id": "mag7",
+      "name": "MAG-7",
+      "category": "shotgun",
+      "type": "Shotgun",
+      "price": 1800,
+      "base_damage": 30,
+      "armor_ratio": 1.5,
+      "armor_penetration_pct": 75.0,
+      "range_modifier": 0.45,
+      "range": 1400,
+      "penetration": 1,
+      "cycle_time": 0.85,
+      "rpm": 70.6,
+      "clip_size": 5,
+      "pellets": 8,
+      "full_auto": false,
+      "spread": 40.0,
+      "move_speed": 225,
+      "recoil": {
+        "magnitude": 165,
+        "angle": 0.0,
+        "angle_variance": 20,
+        "magnitude_variance": 25
+      },
+      "inaccuracy": {
+        "stand": 7.0,
+        "crouch": 5.25,
+        "move": 15.99,
+        "jump": 0.343,
+        "land": 0.103,
+        "fire": 11.19,
+        "ladder": 134.26
+      },
+      "recovery_time": {
+        "stand": 0.3997,
+        "crouch": 0.2855
+      }
+    },
+    {
+      "id": "xm1014",
+      "name": "XM1014",
+      "category": "shotgun",
+      "type": "Shotgun",
+      "price": 2000,
+      "base_damage": 20,
+      "armor_ratio": 1.6,
+      "armor_penetration_pct": 80.0,
+      "range_modifier": 0.7,
+      "range": 3000,
+      "penetration": 1,
+      "cycle_time": 0.35,
+      "rpm": 171.4,
+      "clip_size": 7,
+      "pellets": 6,
+      "full_auto": true,
+      "spread": 38.0,
+      "move_speed": 215,
+      "recoil": {
+        "magnitude": 80,
+        "angle": 0,
+        "angle_variance": 20,
+        "magnitude_variance": 20
+      },
+      "inaccuracy": {
+        "stand": 7.0,
+        "crouch": 5.25,
+        "move": 36.03,
+        "jump": 0.772,
+        "land": 0.232,
+        "fire": 8.83,
+        "ladder": 77.21
+      },
+      "recovery_time": {
+        "stand": 0.5066,
+        "crouch": 0.3618
+      }
+    },
+    {
+      "id": "m249",
+      "name": "M249",
+      "category": "machinegun",
+      "type": "Machinegun",
+      "price": 5200,
+      "base_damage": 32,
+      "armor_ratio": 1.6,
+      "armor_penetration_pct": 80.0,
+      "range_modifier": 0.97,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.08,
+      "rpm": 750.0,
+      "clip_size": 100,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 2.0,
+      "move_speed": 195,
+      "recoil": {
+        "magnitude": 25,
+        "angle": 0,
+        "angle_variance": 50,
+        "magnitude_variance": 2
+      },
+      "inaccuracy": {
+        "stand": 7.7,
+        "crouch": 5.34,
+        "move": 156.25,
+        "jump": 1.328,
+        "land": 0.398,
+        "fire": 3.56,
+        "ladder": 132.81
+      },
+      "recovery_time": {
+        "stand": 0.8289,
+        "crouch": 0.5921
+      }
+    },
+    {
+      "id": "negev",
+      "name": "Negev",
+      "category": "machinegun",
+      "type": "Machinegun",
+      "price": 5700,
+      "base_damage": 35,
+      "armor_ratio": 1.5,
+      "armor_penetration_pct": 75.0,
+      "range_modifier": 0.97,
+      "range": 8192,
+      "penetration": 2,
+      "cycle_time": 0.06,
+      "rpm": 1000.0,
+      "clip_size": 150,
+      "pellets": 1,
+      "full_auto": true,
+      "spread": 2,
+      "move_speed": 195,
+      "recoil": {
+        "magnitude": 22,
+        "angle": 0,
+        "angle_variance": 50,
+        "magnitude_variance": 2
+      },
+      "inaccuracy": {
+        "stand": 10.17,
+        "crouch": 7.63,
+        "move": 159.14,
+        "jump": 1.364,
+        "land": 0.409,
+        "fire": 3.37,
+        "ladder": 136.43
+      },
+      "recovery_time": {
+        "stand": 0.875,
+        "crouch": 0.625
+      }
+    }
+  ]
+}
